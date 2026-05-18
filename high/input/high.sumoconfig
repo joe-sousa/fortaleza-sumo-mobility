@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration>
+    <input>
+        <net-file value="mapa.net.xml"/>
+        <route-files value="routes_high_flow.rou.xml"/>
+    </input>
+    <output>
+        <!--
+        <fcd-output value="fcd_high.xml"/>
+        <summary-output value="summary_high2.xml"/>
+        <summary-output value="summary_high_no_corridor.xml"/>
+        <fcd-output value="fcd_high_no_corridor.xml"/>-->
+        <tripinfo-output value="tripinfo_high.xml"/>
+    </output>
+</configuration>

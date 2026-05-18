@@ -1,0 +1,4 @@
+<vTypes>
+   <vType id="car_passenger" vClass="passenger" accel="2.6" decel="4.5" minGap="2.5" sigma="0.1" maxSpeed="16.7" tau="1" speedFactor="1"/>
+   <vType id="moto_motorcycle" vClass="motorcycle" accel="2.6" decel="4.5" minGap="2.5" sigma="0.1" maxSpeed="16.7" tau="1" speedFactor="1"/>
+</vTypes>

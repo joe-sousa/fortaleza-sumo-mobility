@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration>
+    <input>
+        <net-file value="mapa.net.xml"/>
+        <route-files value="routes_low.rou.xml"/>
+    </input>
+    <output>
+        <!--
+        <fcd-output value="fcd_low_no_corridor.xml"/>
+        <summary-output value="summary_low_no_corridor.xml"/>
+        <tripinfo-output value="tripinfo_low_vfinal.xml"/>
+        <fcd-output value="fcd_low_with_corridor.xml"/>
+        <summary-output value="summary_low_with_corridor.xml"/>
+        -->
+        <tripinfo-output value="tripinfo_low.xml"/>
+    </output>
+</configuration>

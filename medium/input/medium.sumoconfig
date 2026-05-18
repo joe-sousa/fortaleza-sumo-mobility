@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration>
+    <input>
+        <net-file value="mapa.net.xml"/>
+        <route-files value="routes_medium.rou.xml"/>
+    </input>
+    <output>
+    <!--
+    <fcd-output value="fcd_medium-with-corridor.xml"/>
+    <summary-output value="summary_medium-with-corridor.xml"/>
+    -->
+    <tripinfo-output value="tripinfo_medium.xml"/>
+</output>
+</configuration>
