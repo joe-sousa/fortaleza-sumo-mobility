@@ -151,11 +151,23 @@
           period="12"/>
     -->
 
+    <!-- BASELINE MEDIUM
+    warmup_init = 25
+
+    moto_flow_0 = 11
+    moto_flow_1 = 10
+
+    car_flow_1 = 9
+    car_flow_3 = 10
+    car_flow_0 = 13
+    car_flow_2 = 13
+    -->
+
     <flow id="warmup_init"
       type="car__passenger"
       route="r0"
       begin="0"
-      end="100"
+      end="200"
       number="25"/>
 
     <flow id="moto_flow_0"
@@ -163,43 +175,42 @@
           route="r7"
           begin="2"
           end="1200"
-          period="11"/>
+          period="12"/>
 
     <flow id="car_flow_1"
           type="car__passenger"
           route="r1"
           begin="3"
           end="1200"
-          period="9"/>
+          period="6"/>
 
-    <!-- Substituindo r3 por r2 -->
     <flow id="moto_flow_1"
           type="moto__motorcycle"
           route="r2"
           begin="6"
           end="1200"
-          period="10"/>
+          period="12"/>
 
     <flow id="car_flow_3"
           type="car__passenger"
           route="r5"
           begin="10"
           end="1200"
-          period="10"/>
+          period="6"/>
 
     <flow id="car_flow_0"
           type="car__passenger"
           route="r2"
           begin="0"
           end="1200"
-          period="13"/>
+          period="6"/>
           
     <flow id="car_flow_2"
           type="car__passenger"
           route="r6"
           begin="0"
           end="1200"
-          period="13"/>
+          period="6"/>
 
     <!--
     <vehicle id="car_76" type="car__passenger" depart="280.44">

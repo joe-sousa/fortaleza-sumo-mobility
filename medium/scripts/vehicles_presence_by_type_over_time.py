@@ -1,10 +1,10 @@
 import xml.etree.ElementTree as ET
 import matplotlib.pyplot as plt
 
-START = 200
-END = 1200
+START = 245
+END = 1245
 
-tree = ET.parse("../fcd_medium_vfinal_flow3.xml")
+tree = ET.parse("../input/fcd_medium_70_30_with-bikebox.xml")
 root = tree.getroot()
 
 times = []
@@ -45,10 +45,10 @@ plt.plot(times, motos, label="Motorcycles", linewidth=2)
 
 plt.xlabel("Tempo (s)")
 plt.ylabel("Veículos Circulando")
-plt.title("Distribuição por Tipos de Veículos em Média Densidade")
+plt.title("Distribuição por Tipos de Veículos em Média Densidade 70/30")
 plt.grid(True)
 plt.legend()
 
 plt.tight_layout()
-plt.savefig("vehicle_type_timeline_medium.png", dpi=300)
+#plt.savefig("vehicle_type_timeline_medium.png", dpi=300)
 plt.show()

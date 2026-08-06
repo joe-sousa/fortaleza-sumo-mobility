@@ -2,7 +2,7 @@
 
 <configuration>
     <input>
-        <net-file value="mapa.net.xml"/>
+        <net-file value="mapa-no-corridor-boxbike.net.xml"/>
         <route-files value="routes_high_flow.rou.xml"/>
     </input>
     <output>
@@ -11,6 +11,6 @@
         <summary-output value="summary_high2.xml"/>
         <summary-output value="summary_high_no_corridor.xml"/>
         <fcd-output value="fcd_high_no_corridor.xml"/>-->
-        <tripinfo-output value="tripinfo_high.xml"/>
     </output>
+    <tripinfo-output value="tripinfo_high_no_infra.xml"/>
 </configuration>

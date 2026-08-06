@@ -5,11 +5,11 @@ import statistics
 
 # parâmetros
 RANGE = 100           # raio de comunicação em metros
-WARMUP = 235
-END_ANALYSIS = 1235
+WARMUP = 245
+END_ANALYSIS = 1245
 
 # carregar arquivo
-tree = ET.parse("../input/fcd_medium.xml")
+tree = ET.parse("../input/fcd_medium_fixed.xml")
 root = tree.getroot()
 
 times = []
@@ -78,7 +78,7 @@ plt.fill_between(times, lower, upper, color='blue', alpha=0.2,
 
 plt.xlabel("Tempo (s)", fontsize=12)
 plt.ylabel("Média do Número de Vizinhos", fontsize=12)
-plt.title("Média dos Vizinhos - Fortaleza (Alta Densidade)", fontsize=13)
+plt.title("Média dos Vizinhos - Fortaleza (Média Densidade)", fontsize=13)
 
 plt.legend()
 plt.grid(True)

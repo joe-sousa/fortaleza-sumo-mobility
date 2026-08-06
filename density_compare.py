@@ -27,7 +27,7 @@ def process_file(path):
 
 # caminhos dos arquivos
 low_path = "/home/joel/Downloads/sumo/fortaleza/low/input/summary_low.xml"
-medium_path = "/home/joel/Downloads/sumo/fortaleza/medium/input/summary_medium.xml"
+medium_path = "/home/joel/Downloads/sumo/fortaleza/medium/input/summary_medium_fixed.xml"
 high_path = "/home/joel/Downloads/sumo/fortaleza/high/input/summary_high.xml"
 
 # processar
@@ -58,7 +58,15 @@ plt.xlabel("Tempo (s)", fontsize=14)
 plt.ylabel("Veículos em Circulação", fontsize=14)
 plt.title("Comparação de Densidades Veiculares (LOW vs MEDIUM vs HIGH)", fontsize=14)
 
-plt.legend(fontsize=12)
+plt.legend(
+    fontsize=12,
+    loc='upper center',
+    bbox_to_anchor=(0.5, -0.13),
+    ncol=3
+)
+
+plt.subplots_adjust(bottom=0.20)
+
 plt.grid(True)
 
 plt.show()

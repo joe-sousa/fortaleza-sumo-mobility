@@ -69,28 +69,28 @@ def compute_neighbors(file_path):
 # BASELINE (corredor + bolsão)
 # ===============================
 base_low  = compute_neighbors("low/input/fcd_low.xml")
-base_med  = compute_neighbors("medium/input/fcd_medium.xml")
+base_med  = compute_neighbors("medium/input/fcd_medium_fixed.xml")
 base_high = compute_neighbors("high/input/fcd_high.xml")
 
 # ===============================
 # APENAS BOLSÃO
 # ===============================
 box_low  = compute_neighbors("low/input/fcd_low_no_corridor.xml")
-box_med  = compute_neighbors("medium/input/fcd_medium-no-corridor.xml")
+box_med  = compute_neighbors("medium/input/fcd_medium-no-corridor-fixed.xml")
 box_high = compute_neighbors("high/input/fcd_high_no_corridor.xml")
 
 # ===============================
 # APENAS CORREDOR
 # ===============================
 corr_low  = compute_neighbors("low/input/fcd_low_with_corridor.xml")
-corr_med  = compute_neighbors("medium/input/fcd_medium-with-corridor.xml")
+corr_med  = compute_neighbors("medium/input/fcd_medium-with-corridor-fixed.xml")
 corr_high = compute_neighbors("high/input/fcd_high_with_corridor.xml")
 
 # ===============================
 # SEM INFRA
 # ===============================
 none_low  = compute_neighbors("low/input/fcd_low_no_corridor_boxbike.xml")
-none_med  = compute_neighbors("medium/input/fcd_medium-no-corridor-boxbike.xml")
+none_med  = compute_neighbors("medium/input/fcd_medium-no-corridor-boxbike-fixed.xml")
 none_high = compute_neighbors("high/input/fcd_high_no_corridor_boxbike.xml")
 
 print("=== BASELINE ===")

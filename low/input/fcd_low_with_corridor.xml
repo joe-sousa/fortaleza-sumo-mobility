@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!-- generated on 2026-04-19T21:38:39.128954-03:00 by Eclipse SUMO GUI 1.25.0
+<!-- generated on 2026-05-28T17:28:53.825394-03:00 by Eclipse SUMO GUI 1.25.0
 <sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
 
     <input>
-        <net-file value="mapa-with-corridor.net.xml"/>
-        <route-files value="routes_low.rou.xml"/>
+        <net-file value="./mapa-with-corridor.net.xml"/>
+        <route-files value="./routes_low.rou.xml"/>
     </input>
 
     <output>
-        <fcd-output value="fcd_low_with_corridor.xml"/>
-        <summary-output value="summary_low_with_corridor.xml"/>
+        <fcd-output value="./fcd_low_with_corridor.xml"/>
+        <tripinfo-output value="./tripinfo_low_corridor.xml"/>
     </output>
 
 </sumoConfiguration>
