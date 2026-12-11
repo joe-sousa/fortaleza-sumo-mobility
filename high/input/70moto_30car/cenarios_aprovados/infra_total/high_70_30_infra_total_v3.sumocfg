@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configuration>
+  <input>
+    <net-file value="/home/joel/Downloads/sumo/fortaleza/high/input/mapa.net.xml" />
+    <route-files value="/home/joel/Downloads/sumo/fortaleza/high/input/70moto_30car/cenarios_aprovados/infra_total/routes_high_70_30_infra_total_v3.rou.xml" />
+  </input>
+  <time>
+    <begin value="0" />
+    <end value="2500" />
+    <step-length value="0.5" />
+  </time>
+  <output>
+    <summary-output value="/home/joel/Downloads/sumo/fortaleza/high/input/70moto_30car/cenarios_aprovados/infra_total/summary_high_70_30_infra_total_v3.xml" />
+    <tripinfo-output value="/home/joel/Downloads/sumo/fortaleza/high/input/70moto_30car/cenarios_aprovados/infra_total/tripinfo_high_70_30_infra_total_v3.xml" />
+    <fcd-output value="/home/joel/Downloads/sumo/fortaleza/high/input/70moto_30car/cenarios_aprovados/infra_total/fcd_high_70_30_infra_total_v3.xml" />
+  </output>
+  <random_number>
+    <seed value="42" />
+  </random_number>
+</configuration>

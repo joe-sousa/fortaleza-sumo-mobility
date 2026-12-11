@@ -1,0 +1,26 @@
+Loading net-file from '../../../mapa.net.xml' ... done (74ms).
+Warning: Unused states in tlLogic '616297129', program '0' in phase 0 after tl-index 4
+Warning: Unused states in tlLogic '621557233', program '0' in phase 0 after tl-index 2
+Warning: Unused states in tlLogic '621557234', program '0' in phase 0 after tl-index 4
+Loading route-files incrementally from 'routes_low_10_90_infra_total_v4.rou.xml'
+Loading done.
+Simulation started with time: 0.00.
+Warning: Teleporting vehicle 'car_14'; waited too long (yield), lane='1462384168_0', time=450.50.
+Warning: Vehicle 'car_14' ends teleporting on edge '437313891#0', time=450.50.
+Simulation ended at time: 588.00.
+Performance:
+ Duration: 608.09s
+ Real time factor: 0.966962
+ UPS: 40.694634
+Vehicles:
+ Inserted: 95 (Loaded: 99)
+ Running: 30
+ Waiting: 0
+ Teleports: 1 (Yield: 1)
+Statistics (avg of 65):
+ RouteLength: 777.65
+ Speed: 7.86
+ Duration: 124.54
+ WaitingTime: 50.85
+ TimeLoss: 67.27
+ DepartDelay: 0.52

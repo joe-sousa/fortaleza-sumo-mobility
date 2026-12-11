@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configuration>
+  <input>
+    <net-file value="../../../mapa-with-boxbike.net.xml" />
+    <route-files value="routes_low_70_30_bikebox_v2.rou.xml" />
+  </input>
+  <time>
+    <begin value="0" />
+    <end value="1700" />
+    <step-length value="0.5" />
+  </time>
+  <output>
+    <summary-output value="summary_low_70_30_bikebox_v2.xml" />
+    <tripinfo-output value="tripinfo_low_70_30_bikebox_v2.xml" />
+    <fcd-output value="fcd_low_70_30_bikebox_v2.xml" />
+  </output>
+  <report>
+    <log value="sumo_low_70_30_bikebox_v2.log" />
+    <duration-log.statistics value="true" />
+  </report>
+  <random_number>
+    <seed value="42" />
+  </random_number>
+</configuration>

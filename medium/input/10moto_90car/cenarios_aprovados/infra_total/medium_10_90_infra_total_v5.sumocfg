@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configuration>
+  <input>
+    <net-file value="/home/joel/Downloads/sumo/fortaleza/medium/input/mapa.net.xml" />
+    <route-files value="/home/joel/Downloads/sumo/fortaleza/medium/input/10moto_90car/cenarios_aprovados/infra_total/routes_medium_10_90_infra_total_v5.rou.xml" />
+  </input>
+  <time>
+    <begin value="0" />
+    <end value="2000" />
+    <step-length value="0.5" />
+  </time>
+  <!--<output>
+    <summary-output value="/home/joel/Downloads/sumo/fortaleza/medium/input/10moto_90car/cenarios_aprovados/infra_total/summary_medium_10_90_infra_total_v5.xml" />
+    <tripinfo-output value="/home/joel/Downloads/sumo/fortaleza/medium/input/10moto_90car/cenarios_aprovados/infra_total/tripinfo_medium_10_90_infra_total_v5.xml" />
+    <fcd-output value="/home/joel/Downloads/sumo/fortaleza/medium/input/10moto_90car/cenarios_aprovados/infra_total/fcd_medium_10_90_infra_total_v5.xml" />
+  </output>-->
+  <report>
+    <log value="sumo_medium_10_90_infra_total_v4.log" />
+    <duration-log.statistics value="true" />
+  </report>
+  <random_number>
+    <seed value="42" />
+  </random_number>
+</configuration>

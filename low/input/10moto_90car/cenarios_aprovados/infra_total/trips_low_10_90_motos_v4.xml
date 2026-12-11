@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+  <vType id="moto__motorcycle" vClass="motorcycle" />
+  <trip id="moto_0" depart="0.00" from="1366224350#1" to="775534218#8" type="moto__motorcycle" />
+  <trip id="moto_1" depart="62.50" from="273101650#3" to="48506862#2" type="moto__motorcycle" />
+  <trip id="moto_2" depart="125.00" from="771484103" to="828196981#0" type="moto__motorcycle" />
+  <trip id="moto_3" depart="187.50" from="48506862#1" to="48512346#1" type="moto__motorcycle" />
+  <trip id="moto_4" depart="250.00" from="-771484102#0" to="448492195#2" type="moto__motorcycle" />
+  <trip id="moto_5" depart="312.50" from="437313896#1" to="910950566#0" type="moto__motorcycle" />
+  <trip id="moto_6" depart="375.00" from="48530488#6" to="824057788#4" type="moto__motorcycle" />
+  <trip id="moto_7" depart="437.50" from="448492195#3" to="282429691#0" type="moto__motorcycle" />
+  <trip id="moto_8" depart="500.00" from="910950566#0" to="828198751#2" type="moto__motorcycle" />
+  <trip id="moto_9" depart="562.50" from="437313896#2" to="184699429#10" type="moto__motorcycle" />
+  <trip id="moto_10" depart="625.00" from="48512356#2" to="48512346#0" type="moto__motorcycle" />
+  <trip id="moto_11" depart="687.50" from="824057790#4" to="636058178#0" type="moto__motorcycle" />
+  <trip id="moto_12" depart="750.00" from="48512356#0" to="529831997#1" type="moto__motorcycle" />
+  <trip id="moto_13" depart="812.50" from="437313896#3" to="1462384168" type="moto__motorcycle" />
+  <trip id="moto_14" depart="875.00" from="908814166#0" to="437313892#10" type="moto__motorcycle" />
+  <trip id="moto_15" depart="937.50" from="910971657#1" to="48530488#11" type="moto__motorcycle" />
+  <trip id="moto_16" depart="1000.00" from="184699429#2" to="910950566#1" type="moto__motorcycle" />
+  <trip id="moto_17" depart="1062.50" from="529831998#1" to="911362022#4" type="moto__motorcycle" />
+  <trip id="moto_18" depart="1125.00" from="775534218#11" to="184699429#10" type="moto__motorcycle" />
+  <trip id="moto_19" depart="1187.50" from="704960181#1" to="824057804#3" type="moto__motorcycle" />
+  <trip id="moto_20" depart="1250.00" from="48530488#14" to="824057784#0" type="moto__motorcycle" />
+  <trip id="moto_21" depart="1312.50" from="277447973#3" to="910950565" type="moto__motorcycle" />
+  <trip id="moto_22" depart="1375.00" from="824057804#1" to="184502202#0" type="moto__motorcycle" />
+  <trip id="moto_23" depart="1437.50" from="546227123#1" to="437313896#0" type="moto__motorcycle" />
+</routes>

@@ -1,0 +1,49 @@
+Loading configuration ... done.
+Loading net-file from '/home/joel/Downloads/sumo/fortaleza/medium/input/mapa.net.xml' ... done (67ms).
+Warning: Unused states in tlLogic '616297129', program '0' in phase 0 after tl-index 4
+Warning: Unused states in tlLogic '621557233', program '0' in phase 0 after tl-index 2
+Warning: Unused states in tlLogic '621557234', program '0' in phase 0 after tl-index 4
+Loading route-files incrementally from '/home/joel/Downloads/sumo/fortaleza/medium/input/50moto_50car/infra_total/cenario_v2_teste_550/routes_medium_50_50_v2.rou.xml'
+Loading done.
+Simulation version 1.27.1 started with time: 0.00.
+Step #0.00 (0ms ?*RT. ?UPS, vehicles TOT 2 ACT 2 BUF 0)                                   Step #50.00 (0ms ?*RT. ?UPS, vehicles TOT 29 ACT 28 BUF 0)                                Step #100.00 (0ms ?*RT. ?UPS, vehicles TOT 56 ACT 49 BUF 1)                               Step #150.00 (1ms ~= 500.00*RT, ~63000.00UPS, vehicles TOT 85 ACT 63 BUF 0)               Step #200.00 (0ms ?*RT. ?UPS, vehicles TOT 115 ACT 71 BUF 0)                              Step #250.00 (0ms ?*RT. ?UPS, vehicles TOT 145 ACT 80 BUF 0)                              Step #300.00 (0ms ?*RT. ?UPS, vehicles TOT 175 ACT 83 BUF 0)                              Step #350.00 (1ms ~= 500.00*RT, ~88000.00UPS, vehicles TOT 206 ACT 88 BUF 0)              Step #400.00 (1ms ~= 500.00*RT, ~97000.00UPS, vehicles TOT 236 ACT 97 BUF 0)              Step #450.00 (0ms ?*RT. ?UPS, vehicles TOT 265 ACT 103 BUF 0)                             Step #500.00 (0ms ?*RT. ?UPS, vehicles TOT 296 ACT 102 BUF 0)                             Warning: Teleporting vehicle 'veh_0027'; waited too long (jam), lane=':2851758871_5_0', time=527.00.
+Warning: Vehicle 'veh_0027' ends teleporting on edge '437313891#0', time=527.00.
+Step #550.00 (1ms ~= 500.00*RT, ~97000.00UPS, vehicles TOT 316 ACT 97 BUF 0)              Step #600.00 (1ms ~= 500.00*RT, ~93000.00UPS, vehicles TOT 338 ACT 93 BUF 0)              Step #650.00 (0ms ?*RT. ?UPS, vehicles TOT 360 ACT 94 BUF 0)                              Step #700.00 (0ms ?*RT. ?UPS, vehicles TOT 381 ACT 104 BUF 1)                             Warning: Teleporting vehicle 'veh_0166'; waited too long (jam), lane='1462384168_1', time=708.00.
+Warning: Vehicle 'veh_0166' ends teleporting on edge '437313891#0', time=708.00.
+Step #750.00 (1ms ~= 500.00*RT, ~91000.00UPS, vehicles TOT 391 ACT 91 BUF 1)              Step #800.00 (0ms ?*RT. ?UPS, vehicles TOT 402 ACT 88 BUF 1)                              Warning: Teleporting vehicle 'veh_0064'; waited too long (yield), lane='1462384168_0', time=830.50.
+Warning: Vehicle 'veh_0064' ends teleporting on edge '437313891#0', time=830.50.
+Step #850.00 (0ms ?*RT. ?UPS, vehicles TOT 412 ACT 87 BUF 1)                              Step #900.00 (1ms ~= 500.00*RT, ~82000.00UPS, vehicles TOT 424 ACT 82 BUF 0)              Step #950.00 (0ms ?*RT. ?UPS, vehicles TOT 435 ACT 84 BUF 0)                              Step #1000.00 (0ms ?*RT. ?UPS, vehicles TOT 445 ACT 88 BUF 0)                             Warning: Teleporting vehicle 'veh_0168'; waited too long (yield), lane='1462384168_1', time=1012.00.
+Warning: Vehicle 'veh_0168' ends teleporting on edge '437313891#0', time=1012.00.
+Step #1050.00 (1ms ~= 500.00*RT, ~89000.00UPS, vehicles TOT 456 ACT 89 BUF 0)             Step #1100.00 (1ms ~= 500.00*RT, ~88000.00UPS, vehicles TOT 467 ACT 88 BUF 0)             Step #1150.00 (0ms ?*RT. ?UPS, vehicles TOT 477 ACT 91 BUF 0)                             Warning: Teleporting vehicle 'veh_0138'; waited too long (jam), lane='1462384168_0', time=1158.00.
+Warning: Vehicle 'veh_0138' ends teleporting on edge '437313891#0', time=1158.00.
+Step #1200.00 (0ms ?*RT. ?UPS, vehicles TOT 487 ACT 88 BUF 0)                             Step #1250.00 (0ms ?*RT. ?UPS, vehicles TOT 498 ACT 90 BUF 0)                             Warning: Teleporting vehicle 'veh_extra_029'; waited too long (jam), lane='437313889_0', time=1292.50.
+Step #1300.00 (0ms ?*RT. ?UPS, vehicles TOT 508 ACT 91 BUF 0)                             Warning: Vehicle 'veh_extra_029' ends teleporting on edge '910975867', time=1329.00.
+Warning: Teleporting vehicle 'veh_0276'; waited too long (jam), lane='1462384168_1', time=1337.00.
+Warning: Vehicle 'veh_0276' ends teleporting on edge '437313891#1', time=1338.00.
+Warning: Teleporting vehicle 'veh_0260'; waited too long (jam), lane='910971657#0_1', time=1340.50.
+Warning: Vehicle 'veh_0260' ends teleporting on edge '437313891#1', time=1342.50.
+Step #1350.00 (1ms ~= 500.00*RT, ~91000.00UPS, vehicles TOT 518 ACT 91 BUF 1)             Step #1400.00 (1ms ~= 500.00*RT, ~83000.00UPS, vehicles TOT 529 ACT 83 BUF 1)             Step #1450.00 (0ms ?*RT. ?UPS, vehicles TOT 539 ACT 72 BUF 1)                             Step #1500.00 (0ms ?*RT. ?UPS, vehicles TOT 549 ACT 72 BUF 1)                             Step #1550.00 (0ms ?*RT. ?UPS, vehicles TOT 549 ACT 56 BUF 1)                             Step #1600.00 (0ms ?*RT. ?UPS, vehicles TOT 549 ACT 48 BUF 1)                             Step #1650.00 (1ms ~= 500.00*RT, ~45000.00UPS, vehicles TOT 549 ACT 45 BUF 1)             Warning: Teleporting vehicle 'veh_0261'; waited too long (jam), lane=':2851758871_5_1', time=1696.50.
+Warning: Teleporting vehicle 'veh_0295'; waited too long (jam), lane=':6938456431_0_1', time=1696.50.
+Warning: Vehicle 'veh_0261' ends teleporting on edge '437313891#0', time=1696.50.
+Warning: Teleporting vehicle 'veh_0221'; waited too long (jam), lane=':2851758871_5_0', time=1697.00.
+Warning: Vehicle 'veh_0221' ends teleporting on edge '437313891#0', time=1697.00.
+Warning: Vehicle 'veh_0295' ends teleporting on edge '437313891#0', time=1698.00.
+Step #1700.00 (0ms ?*RT. ?UPS, vehicles TOT 549 ACT 42 BUF 1)                             Step #1750.00 (0ms ?*RT. ?UPS, vehicles TOT 549 ACT 39 BUF 1)                             Step #1800.00 (0ms ?*RT. ?UPS, vehicles TOT 549 ACT 36 BUF 1)                             Step #1850.00 (1ms ~= 500.00*RT, ~32000.00UPS, vehicles TOT 549 ACT 32 BUF 1)             Step #1900.00 (0ms ?*RT. ?UPS, vehicles TOT 550 ACT 30 BUF 0)                             Step #1950.00 (0ms ?*RT. ?UPS, vehicles TOT 550 ACT 24 BUF 0)                             Step #2000.00 (0ms ?*RT. ?UPS, vehicles TOT 550 ACT 12 BUF 0)                             Step #2050.00 (0ms ?*RT. ?UPS, vehicles TOT 550 ACT 5 BUF 0)                              Step #2100.00 (0ms ?*RT. ?UPS, vehicles TOT 550 ACT 3 BUF 0)                              Step #2150.00 (0ms ?*RT. ?UPS, vehicles TOT 550 ACT 3 BUF 0)                              Step #2200.00 (0ms ?*RT. ?UPS, vehicles TOT 550 ACT 1 BUF 0)                              Step #2250.00 (0ms ?*RT. ?UPS, vehicles TOT 550 ACT 1 BUF 0)                              Step #2271.00 (0ms ?*RT. ?UPS, vehicles TOT 550 ACT 0 BUF 0)                              
+Simulation ended at time: 2271.00.
+Reason: All vehicles have left the simulation.
+Performance:
+ Duration: 2.16s
+ Real time factor: 1051.88
+ UPS: 134116.720704
+Vehicles:
+ Inserted: 550
+ Running: 0
+ Waiting: 0
+ Teleports: 11 (Jam: 9, Yield: 2)
+Statistics (avg of 550):
+ RouteLength: 951.32
+ Speed: 7.01
+ Duration: 263.23
+ WaitingTime: 167.95
+ TimeLoss: 193.29
+ DepartDelay: 1.62

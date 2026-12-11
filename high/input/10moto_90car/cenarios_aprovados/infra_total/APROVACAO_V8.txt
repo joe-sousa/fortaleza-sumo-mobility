@@ -1,0 +1,36 @@
+HIGH 10m/90c - INFRA TOTAL
+VERSAO SELECIONADA: V8
+
+Area: 0.904 km2
+Densidade nominal: 250 veiculos/km2
+Janela de analise: 500-1500 s
+Simulacao: 0-2500 s
+Passo: 0.5 s
+
+Veiculos programados: 915
+Carros: 823
+Motocicletas: 92
+
+Densidade media observada: 228.45 veiculos/km2
+Desvio relativo: -8.62%
+Desvio-padrao: 14.85 veiculos/km2
+
+Teletransportes na analise: 31
+Teletransportes totais: 61
+
+JUSTIFICATIVA:
+V8 selecionada pelo menor desvio-padrao de densidade
+entre as versoes testadas e pela reducao do crescimento
+da ocupacao no trecho final da janela de analise.
+
+LIMITACAO:
+A V4 apresentou menos teletransportes na janela
+de analise (16). A V8 foi selecionada como compromisso
+entre estabilidade temporal e densidade media.
+
+PROXIMA ETAPA:
+Reutilizar a demanda e os trajetos planejados da V8
+para preparar os cenarios Bikebox, Corridor e No Infra.
+As rotas deverao ser verificadas ou recalculadas
+para cada infraestrutura, preservando a demanda
+comparavel sempre que possivel.

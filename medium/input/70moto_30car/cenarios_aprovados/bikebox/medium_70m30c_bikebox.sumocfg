@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configuration><input><net-file value="../../../mapa-with-boxbike.net.xml" /><route-files value="routes_medium_70_30_bikebox.rou.xml" /></input><time><begin value="0" /><end value="2000" /><step-length value="0.5" /></time><output><summary-output value="summary_medium_70_30_bikebox.xml" /><tripinfo-output value="tripinfo_medium_70_30_bikebox.xml" /><fcd-output value="fcd_medium_70_30_bikebox.xml" /></output><report><log value="sumo_medium_70_30_v3.log" /><duration-log.statistics value="true" /></report></configuration>

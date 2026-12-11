@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configuration>
+  <input>
+    <net-file value="../../../mapa-no-corridor-boxbike.net.xml" />
+    <route-files value="routes_low_10_90_no_infra_v1.rou.xml" />
+  </input>
+  <time>
+    <begin value="0" />
+    <end value="1700" />
+    <step-length value="0.5" />
+  </time>
+  <output>
+    <summary-output value="summary_low_10_90_no_infra_v1.xml" />
+    <tripinfo-output value="tripinfo_low_10_90_no_infra_v1.xml" />
+    <fcd-output value="fcd_low_10_90_no_infra_v1.xml" />
+  </output>
+  <report>
+    <log value="sumo_low_10_90_no_infra_v1.log" />
+    <duration-log.statistics value="true" />
+  </report>
+  <random_number>
+    <seed value="42" />
+  </random_number>
+</configuration>

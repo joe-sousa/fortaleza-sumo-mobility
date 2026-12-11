@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+  <vType id="car__passenger" vClass="passenger" />
+  <trip id="car_0" depart="0.00" from="763503865#0" to="-771484103" type="car__passenger" />
+  <trip id="car_1" depart="62.50" from="437313891#0" to="360392081#2" type="car__passenger" />
+  <trip id="car_2" depart="125.00" from="824057788#0" to="775534218#10" type="car__passenger" />
+  <trip id="car_3" depart="187.50" from="910971658" to="184699429#0" type="car__passenger" />
+  <trip id="car_4" depart="250.00" from="448492189#1" to="1275457744" type="car__passenger" />
+  <trip id="car_5" depart="312.50" from="360392081#2" to="48512346#3" type="car__passenger" />
+  <trip id="car_6" depart="375.00" from="-771484103" to="282429691#4" type="car__passenger" />
+  <trip id="car_7" depart="437.50" from="763503865#3" to="48530488#6" type="car__passenger" />
+  <trip id="car_8" depart="500.00" from="360392081#2" to="546227123#0" type="car__passenger" />
+  <trip id="car_9" depart="562.50" from="828198750#1" to="775534218#9" type="car__passenger" />
+  <trip id="car_10" depart="625.00" from="437313894#2" to="273101659#2" type="car__passenger" />
+  <trip id="car_11" depart="687.50" from="912541734#1" to="437313894#0" type="car__passenger" />
+  <trip id="car_12" depart="750.00" from="184699429#10" to="184699429#11" type="car__passenger" />
+  <trip id="car_13" depart="812.50" from="910950565" to="636058178#2" type="car__passenger" />
+  <trip id="car_14" depart="875.00" from="828198750#1" to="824057785#3" type="car__passenger" />
+  <trip id="car_15" depart="937.50" from="48530488#3" to="966502297#0" type="car__passenger" />
+  <trip id="car_16" depart="1000.00" from="437313896#3" to="48530488#8" type="car__passenger" />
+  <trip id="car_17" depart="1062.50" from="908814165#3" to="704960181#0" type="car__passenger" />
+  <trip id="car_18" depart="1125.00" from="910950569" to="529831997#2" type="car__passenger" />
+  <trip id="car_19" depart="1187.50" from="824057784#2" to="1462384167" type="car__passenger" />
+  <trip id="car_20" depart="1250.00" from="385034876#3" to="437313892#0" type="car__passenger" />
+  <trip id="car_21" depart="1312.50" from="184503745#4" to="385036355#0" type="car__passenger" />
+  <trip id="car_22" depart="1375.00" from="184699429#12" to="437313891#1" type="car__passenger" />
+  <trip id="car_23" depart="1437.50" from="756230826#1" to="437313894#9" type="car__passenger" />
+</routes>
